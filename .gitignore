@@ -1,0 +1,8 @@
+*.fastq
+*.fastq.gz
+*.tmp
+raw_data/
+!results/
+!results/*
+!*.png
+!plastisphere_posidonia_rda.R
